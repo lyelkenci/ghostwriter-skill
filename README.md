@@ -32,7 +32,7 @@ Ghostwriter watches your conversations silently and taps you on the shoulder whe
 
 ## Install
 
-1. Download [`ghostwriter.skill`](./ghostwriter.skill)
+1. Download [`ghostwriter.skill`](https://github.com/lyelkenci/ghostwriter-skill/releases/download/v1.0.0/ghostwriter.skill)
 2. Go to **Claude.ai → Customize → Skills**
 3. Click **+** → upload the file → toggle on
 
